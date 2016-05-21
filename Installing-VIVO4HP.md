@@ -6,15 +6,15 @@ Per instructions at https://github.com/lawlesst/vivo-vagrant
 4. Bring up command line app
 
 
-    $ cd ~\GitHub\lawlesst\vivo-vagrant
-    $ vagrant up
+     $ cd ~\GitHub\lawlesst\vivo-vagrant
+     $ vagrant up
 
 5. This process will take several minutes depending on the speed of our computer and Internet connection -- when it is complete you should see a "VIVO Installed" message.
 6. To install Karma, you must log into the virtual machine, change one script file's permission, and run that script:
 
 
-    $ vagrant ssh
-    $ chmod o+x /home/vagrant/provision/karma.sh
-    $ sudo /home/vagrant/provision/karma.sh install
+     $ vagrant ssh
+     $ chmod o+x /home/vagrant/provision/karma.sh
+     $ sudo /home/vagrant/provision/karma.sh install
 
 
