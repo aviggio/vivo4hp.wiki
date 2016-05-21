@@ -2,7 +2,7 @@ Per instructions at https://github.com/lawlesst/vivo-vagrant
 
 1. Download and install Virtualbox
 2. Download and install Vagrant
-3. Clone git@github.com:lawlesst/vivo-vagrant.git (I use GitHub Desktop client for Mac)
+3. Clone git@github.com:lawlesst/vivo-vagrant.git -- I use GitHub Desktop client for Mac
 4. Bring up command line app
 
 
