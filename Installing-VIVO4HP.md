@@ -7,6 +7,7 @@ Per instructions at https://github.com/lawlesst/vivo-vagrant
 
 
      $ cd ~\GitHub\lawlesst\vivo-vagrant
+
      $ vagrant up
 
 5. This process will take several minutes depending on the speed of our computer and Internet connection -- when it is complete you should see a "VIVO Installed" message.
@@ -14,7 +15,9 @@ Per instructions at https://github.com/lawlesst/vivo-vagrant
 
 
      $ vagrant ssh
+
      $ chmod o+x /home/vagrant/provision/karma.sh
+
      $ sudo /home/vagrant/provision/karma.sh install
 
 
