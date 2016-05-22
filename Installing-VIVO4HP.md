@@ -1,3 +1,5 @@
+# Installing VIVO and Karma
+
 Per instructions at https://github.com/lawlesst/vivo-vagrant
 
 1. Download and install Virtualbox
@@ -20,4 +22,6 @@ Per instructions at https://github.com/lawlesst/vivo-vagrant
 
      $ sudo /home/vagrant/provision/karma.sh install
 
+# Installing Karma
 
+Karma likes having lots of memory to operate in. This isn't always highly available in a virtual machine environment, so you might want to install Karma locally. Per information at https://github.com/usc-isi-i2/Web-Karma/wiki/Installation
