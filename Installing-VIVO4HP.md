@@ -25,3 +25,11 @@ Per instructions at https://github.com/lawlesst/vivo-vagrant
 # Installing Karma
 
 Karma likes having lots of memory to operate in. This isn't always highly available in a virtual machine environment, so you might want to install Karma locally. Per information at https://github.com/usc-isi-i2/Web-Karma/wiki/Installation
+
+1. Install Java Development Kit (JDK 8 Update 92) for Mac
+2. Install Maven 3.x
+
+ * /usr/bin/ruby -e "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/install)"
+ * brew install maven
+
+3. 
