@@ -35,3 +35,10 @@ Karma likes having lots of memory to operate in. This isn't always highly availa
 3. Build/install Karma after changing to root of Karma directory downloaded from GitHub
 
  * mvn clean install
+
+4. Launch Karma's web app
+
+ * cd karma-web
+ * mvn jetty:run
+
+5. Bring up Karma in a local web browser at http://localhost:8080
