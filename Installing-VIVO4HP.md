@@ -32,4 +32,6 @@ Karma likes having lots of memory to operate in. This isn't always highly availa
  * /usr/bin/ruby -e "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/install)"
  * brew install maven
 
-3. 
+3. Build/install Karma after changing to root of Karma directory downloaded from GitHub
+
+ * mvn clean install
