@@ -62,3 +62,4 @@ Karma likes having lots of memory to operate in. This isn't always highly availa
 ## Issues
 
 1. XXX: issue with ODNB titles, e.g., http://www.oxforddnb.com/view/article/63416 lists Anstruther as "Sir" and "diplomat and politician", but not seeing the latter in ODNB XML
+2. Edit mission RDF output in Atom, and search "http(.*)" and replace with <http$1> to fix an issue with diplomat role URIs coming over as literals
