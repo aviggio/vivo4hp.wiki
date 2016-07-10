@@ -42,3 +42,23 @@ Karma likes having lots of memory to operate in. This isn't always highly availa
  * mvn jetty:run
 
 5. Bring up Karma in a local web browser at http://localhost:8080
+
+# Using Karma
+
+1. Import From File
+
+ * OWL Ontology: vivo-isf-public-1.6.owl.xml
+ * OWL Ontology: vivo4hp.owl
+ * XML: ODBN profiles XML file
+
+2. PyTransforms
+
+ * uri = Person URI
+ * label = Person label
+ * url = ODNB DOI
+
+3. Add outgoing link for vCard
+
+## Issues
+
+1. XXX: issue with ODNB titles, e.g., http://www.oxforddnb.com/view/article/63416 lists Anstruther as "Sir" and "diplomat and politician", but not seeing the latter in ODNB XML
