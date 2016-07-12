@@ -65,3 +65,4 @@ Karma likes having lots of memory to operate in. This isn't always highly availa
 2. Edit mission RDF output in Atom, and search "http(.*)" and replace with <http$1> to fix an issue with diplomat role URIs coming over as literals
 3. Think ahead about rdfs:label for individuals -- descriptive names are useful
 4. Is possible to trigger low level exceptions that crash VIVO web app if you ingest RDF triples with unexpected values like string literals as URIs or URIs containing square brackets []
+5. Example PyTransform to strip problem chars from URIs = return getValue("Receiving_country_1").translate({ord(i):None for i in ' []()&?'})
